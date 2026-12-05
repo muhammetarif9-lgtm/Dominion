@@ -1,0 +1,95 @@
+/* Lacivert, mat metal ve parşömen paletli kampanya komuta paneli. */
+:root {
+  --dom-ui10-ink:#0e1b27;
+  --dom-ui10-line:#bd94564d;
+  --dom-ui10-gold:#e2bd78;
+  --dom-ui10-mute:#b2c0cb;
+}
+#top,#bar {background:linear-gradient(105deg,#1b3444,#111f2d 65%,#101a25);border-color:var(--dom-ui10-line)}
+#bar {padding:3px 5px;gap:5px}
+#selectionPanel {min-width:205px;flex:0 0 clamp(205px,26vw,350px);padding:5px 7px;border:1px solid var(--dom-ui10-line);overflow:hidden;background:linear-gradient(140deg,#19303f,#10222e)}
+#status {color:#eed39e;font-size:15px;letter-spacing:.03em}
+#selectionDetail {color:var(--dom-ui10-mute);margin-top:1px}
+#portrait10 {float:left;clear:none;width:48px;height:48px;object-fit:contain;margin:0 6px 0 0;background:#07151f88;border:1px solid #b69b5b4d;border-radius:3px}
+#portrait10[hidden] {display:none}
+.dom-ui10-stats,.dom-ui10-work {display:flex;gap:3px;flex-wrap:wrap;align-items:center;margin-top:3px;min-width:0}
+.dom-ui10-fact {font-size:10px;line-height:1.2;color:#ccdae3;padding:1px 3px;border:1px solid #7997a52b;background:#0a1b2788;border-radius:2px;white-space:nowrap}
+.dom-ui10-fact b {color:#f0d89f;font-weight:600}
+.dom-ui10-work .dom-ui10-fact {color:#bcd7ca;background:#0d2a2a77}
+#commands {grid-template-columns:repeat(8,minmax(44px,1fr));gap:3px;align-content:start}
+#commands button,.dom-ui10-form select {background:linear-gradient(158deg,#294356,#172a39);border-color:#a48755a3;border-radius:4px;color:#eedcc0}
+#commands button:hover,.dom-ui10-form select:hover {border-color:#e5bf74}
+.dom-ui10-form {font-size:10px;color:#dfc28c;margin:0;display:grid;gap:1px;align-content:center;min-width:0;padding:1px 2px}
+.dom-ui10-form select {font-size:10px;line-height:1.1;padding:2px 1px;max-width:100%;width:100%;margin:0}
+.dom-ui10-setup {display:grid;gap:3px;grid-template-columns:1fr;margin:8px 0}
+.dom-ui10-field select:not(#formation10) {max-width:55%;margin-left:9px}
+.dom-ui10-menu-secondary {display:flex;gap:6px;flex-wrap:wrap;width:min(100%,440px)}
+#landing .dom-ui10-menu-secondary button {width:auto;flex:1;white-space:nowrap;padding:6px 8px;margin:0;font-size:12px;text-align:center}
+#infoDialog{border:1px solid var(--dom-ui10-line);border-radius:5px;min-width:min(355px,92vw);box-shadow:0 16px 62px #02080dcc;background:linear-gradient(155deg,#1a3449,#101f2f 65%,#0f1924);padding:17px}
+.dom-ui10-kicker {font:600 11px system-ui,sans-serif;color:#ddb276;letter-spacing:.15em}
+.dom-ui10-title {margin:4px 0 10px;font-size:28px}
+.dom-ui10-savegrid,.dom-ui10-techgrid {display:grid;gap:6px;margin:8px 0}
+.dom-ui10-slot {display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 9px;border:1px solid #a6885455;background:#101f2cd9;border-radius:4px}
+.dom-ui10-slot small,.dom-ui10-civ small,.dom-ui10-agegrid small {display:block;margin-top:4px;color:var(--dom-ui10-mute);font-size:11px}
+.dom-ui10-slot button {min-width:70px;padding:5px 7px;font-size:11px}
+.dom-ui10-slot button:disabled {color:#c9d2db;background:#193241}
+.dom-ui10-note {color:#b4c6d4;font-size:12px}
+.dom-ui10-agegrid {display:grid;grid-template-columns:repeat(2,minmax(130px,1fr));gap:7px;padding-left:0;list-style:none}
+.dom-ui10-agegrid li {padding:7px 9px;border:1px solid var(--dom-ui10-line)}
+.dom-ui10-civgrid {display:grid;grid-template-columns:repeat(2,minmax(135px,1fr));gap:6px}
+.dom-ui10-civ {border:1px solid var(--dom-ui10-line);padding:7px;display:grid;grid-template-columns:auto auto 1fr;align-items:start;gap:6px;background:#0c1b27a1}
+#civPreview .dom-ui10-civ{margin-top:7px;grid-template-columns:auto 1fr}
+.dom-ui10-civtext p{font-size:12px;margin:4px 0}
+.dom-ui10-badge {display:grid;place-items:center;min-width:23px;min-height:22px;padding:1px 3px;color:var(--dom-ui10-gold);border:1px solid var(--dom-ui10-line);background:#312a1a66}
+#infoContent .dom-ui10-civ img{width:52px;height:51px}
+@media(max-height:475px) and (orientation:landscape){
+  #selectionPanel{flex-basis:clamp(150px,24vw,250px);min-width:150px;padding:3px 4px}
+  #status{font-size:12px}
+  #selectionDetail{font-size:9px}
+  #portrait10{width:33px;height:33px;margin-right:4px}
+  #commands{grid-template-columns:repeat(8,minmax(43px,1fr));gap:2px}
+  #commands button{min-height:25px;font-size:9px;padding:2px}
+  .dom-ui10-fact{font-size:9px;padding:0 2px}
+  .dom-ui10-stats,.dom-ui10-work{gap:1px;margin-top:2px}
+}
+@media(max-width:660px) and (orientation:landscape){#commands{grid-template-columns:repeat(5,minmax(42px,1fr))}}
+@media(orientation:portrait){
+  #selectionPanel{flex:1 0 100%;min-width:0;padding:3px 5px}
+  #portrait10{width:33px;height:33px}
+  #commands{grid-template-columns:repeat(5,minmax(45px,1fr));flex:1 0 100%}
+  #commands button{font-size:9px;padding:2px;min-height:27px}
+  #bar{gap:3px}
+  .dom-ui10-civgrid{grid-template-columns:1fr}
+}
+.dom-ui10-diplomacy,.dom-ui10-gift{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.dom-ui10-gift{margin:8px 0;padding:5px 7px;border:1px solid var(--dom-ui10-line)}
+.dom-ui10-gift input{width:72px;padding:5px;background:#0b1925;color:#f1deba;border:1px solid var(--dom-ui10-line);border-radius:3px}
+.dom-ui10-gift button,.dom-ui10-diplomacy button{padding:5px 7px;font-size:12px}
+@media(min-width:680px){
+  .dom-ui10-techgrid{grid-template-columns:repeat(2,minmax(220px,1fr))}
+  .dom-ui10-techgrid .dom-ui10-slot{align-items:start;flex-direction:column}
+}
+.dom-ui10-stats .dom-ui10-fact{white-space:normal;overflow-wrap:anywhere}
+/* Campaign command deck: narrower than the landscape, keeps the artwork open. */
+#landing main {display:grid;grid-template-columns:repeat(2,minmax(115px,205px));align-content:start;gap:5px 7px}
+#landing main > .crest,#landing main > h1,#landing main > p,#landing main > #newMenu,#landing main > .dom-ui10-menu-secondary {grid-column:1/-1}
+#landing main > p {margin-bottom:12px}
+#landing main > button {width:100%;margin:0;position:relative;min-height:36px;padding:7px 10px 7px 28px;border-color:#bc995b93;background:linear-gradient(115deg,#243b4cb5,#102332d9);text-align:left;box-shadow:0 3px 12px #04101851}
+#landing main > #newMenu {background:linear-gradient(130deg,#f5dfab,#bc9658);min-height:43px;color:#152331;font-weight:700;padding-left:35px;border-color:#f0d49d;text-align:left}
+#landing main > button::before {content:'◆';position:absolute;left:9px;top:50%;transform:translateY(-50%);font:12px Georgia,serif;color:#d6b575}
+#landing main > #newMenu::before {content:'♜';color:#59431c;font-size:17px;left:11px}
+#landing main > #continueMenu::before {content:'↻'}
+#landing main > #civMenu::before {content:'♜'}
+#landing main > #helpMenu::before {content:'?'}
+#landing main > #settingMenu::before {content:'⚙'}
+#landing .dom-ui10-menu-secondary {margin-top:3px;width:100%}
+@media(max-width:420px){
+  #landing main{grid-template-columns:repeat(2,minmax(105px,1fr));width:100%}
+  #landing main > button{font-size:13px}
+}
+@media(max-height:475px) and (orientation:landscape){
+  #landing main {gap:4px 5px}
+  #landing main > p {margin:2px 0 6px}
+  #landing main > button {min-height:28px;padding:4px 7px 4px 26px;font-size:12px}
+  #landing main > #newMenu {min-height:33px;padding-left:33px}
+}
