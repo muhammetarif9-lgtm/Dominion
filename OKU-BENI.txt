@@ -1,0 +1,34 @@
+DOMINION V9 · TAŞ VE TOPRAK
+
+OYNAMAK İÇİN
+ZIP’i tamamen çıkar. Ana klasördeki index.html dosyasını Chrome’da aç.
+İnternet veya kurulum gerekmez. Telefonda yatay tut.
+Android dosya yöneticisi HTML’yi Chrome ile açmıyorsa bilgisayarda aç
+veya index.html dosyasını web barındırmana yükle. Mevcut sürümü
+etkilemeden denemek için GitHub Pages’te ayrı bir klasör kullan.
+
+DOSYALAR
+index.html — bütün oyun ve görselleri içeren tek dosyalık sürüm.
+kaynak/ — ayrı WebP görselleri, CSS ve JavaScript ile düzenlenebilir sürüm.
+İki oynama biçiminden yalnızca birini kullanman yeterli.
+
+YENİLİKLER
+Madenler ayrı model ve rezervlere sahip. Biten maden tükenmiş görünür,
+daha sonra aynı konumda dolmak yerine yakında yeni bir yatak açılır.
+Ayrı arazi dokuları, yollar, yeni açılış, farklı ağaç ve yapı siluetleri.
+Köylü yürüyüşü, kazma, odunculuk ve sepetli toplama için kareler var.
+Köylülere art arda dokunarak seç; emir verince grupta kalırlar.
+İki parmakla yakınlaştır. Bina seç, temel konumuna dokun, “İnşa et”e bas.
+Kaynaklar işçi depoya varana kadar stoğa eklenmez.
+
+V8’DEN KORUNANLAR
+10 medeniyet seçeneği ve seferde toplam 5 medeniyete kadar oyun.
+Rakip, harita, zorluk, ateşkes, diplomasi, ekonomi ve kayıt kodu.
+V8 kayıt anahtarı aynı: aynı site / aynı tarayıcıdaki kayıtlar uyumlu.
+Farklı bir klasörde veya çevrimdışı açılan oyunda tarayıcı kayıt erişimi değişebilir.
+
+TEKNİK
+Arazi WebGL, birimler ve arayüz Canvas 2D üzerinde karma çizilir.
+Yavaş cihazda ana menü > Ayarlar > Uyumluluk (Canvas) seçilebilir.
+WebGL olmayan tarayıcıda otomatik olarak Canvas’a döner.
+Tam 3B motor veya tüm askerler için yeni animasyon seti değildir.
